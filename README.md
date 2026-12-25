@@ -10,7 +10,7 @@ Não abra `index.html` diretamente.
 
 ### Aplicativo Windows — versão portátil
 
-Baixe `Domfe-TV-2.3.4-windows-x64.exe`, coloque-o em uma pasta própria
+Baixe `Domfe-TV-2.3.5-windows-x64.exe`, coloque-o em uma pasta própria
 (por exemplo, `Documentos/Domfe TV`) e dê dois cliques. Não é necessário
 instalar Python, Node.js ou configurar um navegador.
 
@@ -35,7 +35,7 @@ da versão desejada. Os arquivos **Source code** são destinados a desenvolvimen
 
 ### Aplicativo macOS — Apple Silicon (M1 ou posterior)
 
-Baixe `Domfe-TV-2.3.4-mac-arm64.zip` em [Releases](https://github.com/gelias/domfe-tv/releases),
+Baixe `Domfe-TV-2.3.5-mac-arm64.zip` em [Releases](https://github.com/gelias/domfe-tv/releases),
 extraia o ZIP e mova **Domfe TV.app** para uma pasta própria ou para Aplicativos.
 Abra o aplicativo e mantenha a internet até concluir a preparação das mídias.
 Não requer Python ou Node.js. As próximas aberturas funcionam offline.
@@ -156,6 +156,31 @@ download sem login. O aplicativo verifica o conteúdo em cada inicialização e
 só substitui a mídia depois de receber um arquivo completo com checksum válido.
 
 ## Testes
+
+Com Node.js instalado:
+
+```bash
+npm test
+```
+
+Os testes percorrem dois ciclos da playlist, verificam o comportamento sem loop,
+validam a configuração e confirmam que cenas de vídeo nunca recebem temporizador.
+
+## Verificação de áudio
+
+
+O equilíbrio de áudio usa `music.volume` (0,22) e `video.volume` (0,088) em
+`config/settings.json`. Os ganhos diferentes compensam a diferença de volume
+dos arquivos originais. Ao substituir qualquer mídia, execute
+`python3 scripts/check-audio-levels.py` com FFmpeg disponível (ou use
+`--ffmpeg /caminho/ffmpeg`); a verificação falha se a diferença exceder 1 LU.
+Não ajuste apenas um ganho sem repetir essa medição.
+
+Para testar o ciclo real, com Playwright e Chromium disponíveis e a aplicação
+iniciada, execute `node scripts/check-audio-browser.cjs`. `DOMFE_TEST_URL`
+seleciona o servidor e `DOMFE_CHROME` permite informar o executável do Chrome.
+O teste acelera as cenas comuns e reproduz o vídeo inteiro a 16×, verificando
+ganhos, pausa da música, retorno ao início e erros de console em 1920×1080.
 
 Com Node.js instalado:
 

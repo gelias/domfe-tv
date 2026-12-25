@@ -4,6 +4,7 @@ import { PlaylistEngine } from './core/playlist-engine.js';
 import { prioritizeNoticesForDay } from './core/notice-order.js';
 import { prepareRuntimeMode } from './core/runtime-mode.js';
 import { createScene } from './scenes/index.js';
+import { sceneMediaContext } from './core/media-volume.js';
 import { prepareDesktopMedia } from './core/desktop-setup.js';
 
 const stage = document.getElementById('stage');
@@ -38,7 +39,7 @@ async function activate(item, _index, context) {
     await audioManager.fadeOutAndPause();
   }
 
-  const controller = createScene(item, { ...context, muted, videoVolume: settings.video?.volume });
+  const controller = createScene(item, sceneMediaContext(settings, context, muted));
   const incoming = controller.element;
   const outgoing = currentElement;
   sceneHost.append(incoming);

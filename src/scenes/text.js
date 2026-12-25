@@ -42,12 +42,14 @@ export function createTextScene(item) {
   }
   if (item.type === 'notice' && item.image) {
     body.classList.add('notice-layout');
+    if (item.noticeLayout === 'event') body.classList.add('notice-layout-event');
     if (item.imageStyle === 'illustration') body.classList.add('notice-layout-illustrated');
     if (item.imageOffset === 'lower') body.classList.add('notice-image-lower');
     const copy = el('div', 'notice-copy');
     if (item.contextLabel) copy.append(reveal('div', 'notice-context', item.contextLabel, 1));
     copy.append(reveal('h1', `scene-title${item.titleNoWrap ? ' notice-title-nowrap' : ''}${item.titleCompact ? ' notice-title-compact' : ''}`, item.title, 1));
     if (item.text) copy.append(reveal('p', 'lead', item.text, 2));
+    if (item.footer) copy.append(reveal('p', 'notice-footer', item.footer, 3));
     const image = el('img', `notice-image${item.imageStyle === 'illustration' ? ' notice-illustration' : ''} reveal reveal-2`);
     image.src = item.image;
     image.alt = item.imageAlt || item.title;

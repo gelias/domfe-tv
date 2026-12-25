@@ -53,6 +53,21 @@ export function createAgendaScene(item) {
     observer.observe(element);
     observer.observe(body);
     return { ...passiveController(element), dispose() { observer.disconnect(); } };
+  } else if (item.image && item.featured) {
+    body.classList.add('agenda-featured');
+    const copy = el('div', 'agenda-featured-copy');
+    copy.append(
+      reveal('p', 'eyebrow', item.eyebrow, 1),
+      reveal('h1', 'scene-title', item.title, 2),
+      reveal('p', 'agenda-featured-theme', item.text, 3),
+      reveal('p', 'agenda-featured-speakers', item.speakers, 3),
+      reveal('p', 'agenda-featured-when', item.when, 4)
+    );
+    if (item.footer) copy.append(reveal('p', 'agenda-featured-footer', item.footer, 4));
+    const image = el('img', 'agenda-featured-image reveal reveal-2');
+    image.src = item.image;
+    image.alt = item.imageAlt || item.title;
+    body.append(copy, image);
   } else if (item.image) {
     body.classList.add('agenda-card-stage');
     const image = el('img', 'agenda-image reveal reveal-1');

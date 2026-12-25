@@ -28,3 +28,15 @@ test('terça, quinta e sexta priorizam avisos das exposições doutrinárias', (
     assert.deepEqual(ordered.slice(1, 4).map(item => item.title), ['Boas-vindas', 'Exposição', 'Celular']);
   }
 });
+
+test('aviso fixado no fim permanece após os demais avisos em todos os dias', () => {
+  const configured = [...playlist.slice(0, -1),
+    {type: 'notice', title: 'Aviso fixo', noticePinned: 'last', noticeGroup: 'common'},
+    playlist.at(-1)];
+  for (let day = 0; day < 7; day += 1) {
+    const ordered = prioritizeNoticesForDay(configured, day);
+    assert.equal(ordered.at(-2).title, 'Aviso fixo');
+    assert.equal(ordered.at(-1).title, 'Depois');
+    assert.equal(ordered[1].title, 'Boas-vindas');
+  }
+});

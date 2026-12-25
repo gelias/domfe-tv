@@ -1,8 +1,8 @@
-## Domfe TV 2.3.4 — Windows e Mac Apple Silicon
+## Domfe TV 2.3.5 — Windows e Mac Apple Silicon
 
 ### Como usar
 
-1. Baixe **Domfe-TV-2.3.4-windows-x64.exe** nos arquivos desta Release.
+1. Baixe **Domfe-TV-2.3.5-windows-x64.exe** nos arquivos desta Release.
 2. Coloque o executável em uma pasta própria, como `Documentos/Domfe TV`.
 3. Dê dois cliques. Não é necessário instalar Python ou Node.js.
 4. Na primeira abertura, mantenha a conexão com a internet enquanto o aplicativo prepara a música e o vídeo (aproximadamente 266 MB).
@@ -10,7 +10,7 @@
 
 ### macOS — Apple Silicon
 
-1. Baixe **Domfe-TV-2.3.4-mac-arm64.zip** (M1 ou posterior; não serve para Intel).
+1. Baixe **Domfe-TV-2.3.5-mac-arm64.zip** (M1 ou posterior; não serve para Intel).
 2. Extraia e mova **Domfe TV.app** para uma pasta própria ou Aplicativos.
 3. Abra e aguarde a preparação das mídias; não requer Python ou Node.js.
 4. Se o macOS bloquear, confira a origem e o checksum e use **Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim**. O aplicativo não é assinado nem notarizado pela Apple. Não desative o Gatekeeper.
@@ -18,14 +18,11 @@
 
 ### Novidades
 
-- Programação de novembro de 2026 atualizada conforme a escala oficial: 17 datas e 22 palestras em cinco semanas.
-- Inclui a Palestra Musical Espírita do Coral Semeadores da Luz em 13/11 e as duas palestras de cada segunda-feira.
-
-- Aplicativo com janela própria e identidade visual da Domfe.
-- Download automático de mídias ausentes ou inválidas, com progresso e opção de tentar novamente.
-- Verificação SHA-256 antes da reprodução; downloads incompletos não são utilizados.
-- Mídias salvas na pasta `assets` ao lado do executável. Se a pasta não permitir escrita, usa `%APPDATA%/Domfe TV/assets`.
-- Programação em loop, vídeo integral e transições de áudio preservados.
+- Programação de dezembro de 2026: 18 datas e 22 palestras.
+- Retiradas as divulgações encerradas da Palestra Jovem e do galeto.
+- Cards mensais compactos e uniformes; maior contraste em Acolhimento e serviço.
+- Corrigido o salto de volume no vídeo Evangelho no Lar: ganhos calibrados e diferença de apenas 0,2 LU entre música e vídeo.
+- Testes de volume, mute, pausa/retomada e ciclo da playlist incluídos.
 
 ### Compatibilidade e observações
 

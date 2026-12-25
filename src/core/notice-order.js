@@ -2,6 +2,7 @@ const DOCTRINAL_DAYS = new Set([2, 4, 5]);
 
 function priorityFor(item, day) {
   if (item.noticePinned === 'first') return -10;
+  if (item.noticePinned === 'last') return 10;
   if (day === 1 && item.noticeGroup === 'monday') return 0;
   if (DOCTRINAL_DAYS.has(day) && item.noticeGroup === 'doctrinal') return 0;
   if (item.noticeGroup === 'common') return 1;

@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## v2.3.5 — 25/12/2026
+
+- Programação de dezembro: 18 datas e 22 palestras, em cards compactos e uniformes.
+- Palestra Jovem e galeto retirados da playlist, conforme revisão.
+- Cards de acolhimento com contraste reforçado.
+- Equilíbrio de áudio: música a 22% e vídeo a 8,8%; diferença medida de 0,2 LU. Ganho do vídeo aplicado antes da reprodução e testes de regressão incluídos.
+
+
 ## v2.3.0 — Aplicativo desktop e preparação de mídias (30/10/2026)
 
 - Aplicativo Electron com a interface existente, janela própria, isolamento do processo de interface e protocolo local com suporte a faixas de áudio/vídeo.

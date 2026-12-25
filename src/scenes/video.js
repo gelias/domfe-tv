@@ -1,15 +1,16 @@
 import { el, section } from './helpers.js';
+import { mediaVolume } from '../core/media-volume.js';
 
-export function createVideoScene(item, { complete, muted, videoVolume = 1 }) {
+export function createVideoScene(item, { complete, muted, videoVolume }) {
   const element = section('video');
   const shell = el('div', 'video-shell');
   const video = el('video');
+  video.volume = mediaVolume({ video: { volume: videoVolume } }, 'video');
+  video.muted = muted;
   video.src = item.src;
   video.autoplay = true;
   video.playsInline = true;
   video.preload = 'auto';
-  video.muted = muted;
-  video.volume = videoVolume;
   video.setAttribute('aria-label', item.title || 'Vídeo institucional');
   shell.append(video);
   element.append(shell);

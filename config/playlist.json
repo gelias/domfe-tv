@@ -114,211 +114,212 @@
   {
     "type": "agenda",
     "duration": 24,
-    "eyebrow": "Programação de novembro de 2026",
+    "eyebrow": "Programação de dezembro de 2026",
     "title": "1ª semana",
+    "month": "DEZ",
     "entries": [
       {
-        "day": 2,
-        "weekday": "Segunda",
-        "time": "20h15",
-        "age": "+12 anos",
-        "talks": [
-          {
-            "title": "Vidas sucessivas",
-            "speaker": "Milton Silveira"
-          },
-          {
-            "title": "As compulsões nos processos obsessivos",
-            "speaker": "Gilmar Oliveira"
-          }
-        ]
+        "day": 1,
+        "weekday": "Terça",
+        "time": "15h",
+        "title": "O egoísmo",
+        "speaker": "Janice Rosetti"
       },
       {
         "day": 3,
-        "weekday": "Terça",
-        "time": "15h",
-        "title": "Reconciliar-se com os adversários",
-        "speaker": "Iara Motta"
-      },
-      {
-        "day": 5,
         "weekday": "Quinta",
         "time": "15h",
-        "title": "Benefícios pagos com a ingratidão",
-        "speaker": "Paulo Figueiredo"
+        "title": "Legendas do tribuno espírita",
+        "speaker": "Milton Silveira"
       },
       {
-        "day": 6,
+        "day": 4,
         "weekday": "Sexta",
         "time": "20h15",
-        "title": "O jugo leve",
-        "speaker": "Carlos Ubirajara"
+        "title": "Questões 937 e 938",
+        "speaker": "Jorgede Siqueira"
       }
-    ],
-    "month": "NOV"
+    ]
   },
   {
     "type": "agenda",
     "duration": 24,
-    "eyebrow": "Programação de novembro de 2026",
+    "eyebrow": "Programação de dezembro de 2026",
     "title": "2ª semana",
+    "month": "DEZ",
     "entries": [
       {
-        "day": 9,
+        "day": 7,
         "weekday": "Segunda",
         "time": "20h15",
         "age": "+12 anos",
         "talks": [
           {
-            "title": "Legendas do literato espírita",
-            "speaker": "Ronaldo Bagesteiro"
+            "title": "Legendas do tribuno espírita",
+            "speaker": "Milton Silveira"
           },
           {
-            "title": "Desafetos do passado, obsessores do presente",
-            "speaker": "Ademir dos Reis"
+            "title": "Desobsessão",
+            "speaker": "Marco Sumienski",
+            "subtitle": "Renovando atitudes"
           }
         ]
       },
       {
-        "day": 10,
+        "day": 8,
         "weekday": "Terça",
         "time": "15h",
-        "title": "Bem aventurados os mansos e pacíficos",
+        "title": "A fé transporta montanhas",
         "speaker": "Lia Mara Silveira"
       },
       {
-        "day": 12,
+        "day": 10,
         "weekday": "Quinta",
         "time": "15h",
-        "title": "Endireitar os caminhos",
-        "speaker": "Milton Silveira"
-      },
-      {
-        "day": 13,
-        "weekday": "Sexta",
-        "time": "20h15",
-        "title": "Palestra Musical Espírita",
-        "speaker": "Coral Semeadores da Luz"
-      }
-    ],
-    "month": "NOV"
-  },
-  {
-    "type": "agenda",
-    "duration": 24,
-    "eyebrow": "Programação de novembro de 2026",
-    "title": "3ª semana",
-    "entries": [
-      {
-        "day": 16,
-        "weekday": "Segunda",
-        "time": "20h15",
-        "age": "+12 anos",
-        "talks": [
-          {
-            "title": "Certamente",
-            "speaker": "Clarice Bittar"
-          },
-          {
-            "title": "Angústia na obsessão",
-            "speaker": "Marco Sumienski"
-          }
-        ]
-      },
-      {
-        "day": 17,
-        "weekday": "Terça",
-        "time": "15h",
-        "title": "A paciência",
-        "speaker": "Ana Maria"
-      },
-      {
-        "day": 19,
-        "weekday": "Quinta",
-        "time": "15h",
-        "title": "A riqueza real",
-        "speaker": "Marco Sumienski"
-      },
-      {
-        "day": 20,
-        "weekday": "Sexta",
-        "time": "20h15",
-        "title": "Parábola do semeador",
-        "speaker": "Gilmar Oliveira"
-      }
-    ],
-    "month": "NOV"
-  },
-  {
-    "type": "agenda",
-    "duration": 24,
-    "eyebrow": "Programação de novembro de 2026",
-    "title": "4ª semana",
-    "entries": [
-      {
-        "day": 23,
-        "weekday": "Segunda",
-        "time": "20h15",
-        "age": "+12 anos",
-        "talks": [
-          {
-            "title": "Melhorar para progredir",
-            "speaker": "Cedenir Mendes"
-          },
-          {
-            "title": "O egoísmo na gênese obsessiva",
-            "speaker": "Vera da Rosa"
-          }
-        ]
-      },
-      {
-        "day": 24,
-        "weekday": "Terça",
-        "time": "15h",
-        "title": "O homem de bem",
-        "speaker": "Cátia Silene"
-      },
-      {
-        "day": 26,
-        "weekday": "Quinta",
-        "time": "15h",
-        "title": "Com amor",
+        "title": "Melhor sofrer no bem",
         "speaker": "Cora Pavin"
       },
       {
-        "day": 27,
+        "day": 11,
         "weekday": "Sexta",
         "time": "20h15",
-        "title": "Endireitar os caminhos",
-        "speaker": "Milton Silveira"
+        "title": "A espada simbólica",
+        "speaker": "André Andrade"
       }
-    ],
-    "month": "NOV"
+    ]
   },
   {
     "type": "agenda",
     "duration": 24,
-    "eyebrow": "Programação de novembro de 2026",
-    "title": "5ª semana",
+    "eyebrow": "Programação de dezembro de 2026",
+    "title": "3ª semana",
+    "month": "DEZ",
     "entries": [
       {
-        "day": 30,
+        "day": 14,
         "weekday": "Segunda",
         "time": "20h15",
         "age": "+12 anos",
         "talks": [
           {
-            "title": "Estações necessárias",
-            "speaker": "Cassiane Fleck"
+            "title": "Jesus entre os homens",
+            "speaker": "Ronaldo Bagesteiro"
           },
           {
-            "title": "Atraindo obsessores",
-            "speaker": "Sônia Neumann"
+            "title": "Os fluidos da terapia desobsessiva",
+            "speaker": "Vera da Ros"
           }
         ]
+      },
+      {
+        "day": 15,
+        "weekday": "Terça",
+        "time": "15h",
+        "title": "O homem no mundo",
+        "speaker": "Leone Zangalli"
+      },
+      {
+        "day": 17,
+        "weekday": "Quinta",
+        "time": "15h",
+        "title": "A boa parte",
+        "speaker": "Paulo Figueiredo"
+      },
+      {
+        "day": 18,
+        "weekday": "Sexta",
+        "time": "20h15",
+        "title": "No trato comum",
+        "speaker": "Guilherme Elias"
       }
-    ],
-    "month": "NOV"
+    ]
+  },
+  {
+    "type": "agenda",
+    "duration": 24,
+    "eyebrow": "Programação de dezembro de 2026",
+    "title": "4ª semana",
+    "month": "DEZ",
+    "entries": [
+      {
+        "day": 21,
+        "weekday": "Segunda",
+        "time": "20h15",
+        "age": "+12 anos",
+        "talks": [
+          {
+            "title": "Caindo em si",
+            "speaker": "Clarice Bittar"
+          },
+          {
+            "title": "Obsessão",
+            "speaker": "Ademir dos Reis",
+            "subtitle": "o que é preciso saber."
+          }
+        ]
+      },
+      {
+        "day": 22,
+        "weekday": "Terça",
+        "time": "15h",
+        "title": "Causas anteriores das aflições",
+        "speaker": "Iara Motta"
+      },
+      {
+        "day": 24,
+        "weekday": "Quinta",
+        "time": "15h",
+        "title": "Renasce agora",
+        "speaker": "Milton Silveira"
+      },
+      {
+        "day": 25,
+        "weekday": "Sexta",
+        "time": "20h15",
+        "title": "Natal",
+        "speaker": "Esther Silveira"
+      }
+    ]
+  },
+  {
+    "type": "agenda",
+    "duration": 24,
+    "eyebrow": "Programação de dezembro de 2026",
+    "title": "5ª semana",
+    "month": "DEZ",
+    "entries": [
+      {
+        "day": 28,
+        "weekday": "Segunda",
+        "time": "20h15",
+        "age": "+12 anos",
+        "talks": [
+          {
+            "title": "Beneficência e paciência",
+            "speaker": "Cedenir Mendes"
+          },
+          {
+            "title": "Desobsessão",
+            "speaker": "Gilmar Oliveira",
+            "subtitle": "Ação sobre o ser inteligente"
+          }
+        ]
+      },
+      {
+        "day": 29,
+        "weekday": "Terça",
+        "time": "15h",
+        "title": "O homem de bem",
+        "speaker": "Ana Maria"
+      },
+      {
+        "day": 31,
+        "weekday": "Quinta",
+        "time": "15h",
+        "title": "Ganhar",
+        "speaker": "Marco Sumienski"
+      }
+    ]
   },
   {
     "type": "notice",
@@ -348,6 +349,7 @@
     "imageStyle": "illustration",
     "imageAlt": "Ilustração de uma visitante colocando o celular no modo silencioso"
   },
+
   {
     "type": "notice",
     "duration": 18,

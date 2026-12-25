@@ -1,7 +1,9 @@
+import { mediaVolume } from './media-volume.js';
+
 export class AudioManager {
   constructor(audio, settings = {}) {
     this.audio = audio;
-    this.volume = settings.volume ?? 0.8;
+    this.volume = mediaVolume({ music: settings }, 'music');
     this.fadeMs = settings.fadeMs ?? 500;
     this.muted = false;
     this.operation = 0;
